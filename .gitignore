@@ -1,0 +1,7 @@
+postfix_evaluator
+*.out
+.DS_Store
+CS2011-Postfix-Project/ArrayQueue
+CS2011-Postfix-Project/ArrayStack
+CS2011-Postfix-Project/main
+cs
