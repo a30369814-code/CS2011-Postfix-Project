@@ -10,3 +10,10 @@ C++ coursework for postfix expression evaluation, with array-based stack and que
 - `cs.cpp` — additional C++ source
 
 See the project documentation for details.
+
+## Repository overview
+
+C++ postfix evaluation coursework.
+
+**Topics:** `cpp` · `data-structures` · `stack` · `coursework`
+
